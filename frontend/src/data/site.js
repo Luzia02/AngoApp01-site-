@@ -7,9 +7,9 @@ export const EMAIL = "angoapps0@gmail.com";
 export const wa = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 
 export const IMAGES = {
-  hero: "https://static.prod-images.emergentagent.com/jobs/bcefc31d-9925-496e-aa37-107b08311035/images/17c5d66da9397b61c24a9b861d3e26df571976966be6e799d12ca0ea35f0f23f.jpeg",
-  orb: "https://static.prod-images.emergentagent.com/jobs/bcefc31d-9925-496e-aa37-107b08311035/images/52bce3b974733a75a4795c9ea817aab79ece11b7d3334880a6c05a2eb46123fb.jpeg",
-  mobile: "https://static.prod-images.emergentagent.com/jobs/bcefc31d-9925-496e-aa37-107b08311035/images/e0096cd4c6dba8ee453ddb42ef6da332773172f841a507fb3faad0e4dfb497d5.jpeg",
+  hero: "/hero-visual.jpg",
+  orb: "/hero-orb.jpg",
+  mobile: "/app-mockup.jpg",
   luanda: "https://images.unsplash.com/photo-1630343350724-2eafe052719f?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600",
 };
 

@@ -31,7 +31,7 @@ export const Navbar = () => {
     >
       <nav className="mx-auto max-w-[1280px] px-5 lg:px-8 h-[70px] flex items-center justify-between">
         <button onClick={() => go("#inicio")} data-testid="nav-logo-btn" className="shrink-0">
-          <Logo />
+          <Logo className="h-11 sm:h-12" />
         </button>
 
         <div className="hidden lg:flex items-center gap-7">

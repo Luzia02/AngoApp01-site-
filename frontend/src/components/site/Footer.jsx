@@ -17,7 +17,7 @@ export const Footer = () => {
 
         <div className="mt-10 grid grid-cols-1 md:grid-cols-[1.4fr_1fr_1fr] gap-12 border-t border-line pt-12">
           <div>
-            <Logo />
+            <Logo className="h-16" />
             <p className="mt-5 max-w-xs text-sm text-steel leading-relaxed">{t.footer.tagline}</p>
           </div>
 
