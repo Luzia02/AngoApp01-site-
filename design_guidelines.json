@@ -1,0 +1,111 @@
+{
+  "theme": "dark",
+  "typography": {
+    "headings": "Outfit",
+    "body": "Plus Jakarta Sans",
+    "font_imports": "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');",
+    "rules": "DO NOT use Inter or Space Grotesk. Headings must be tight tracking (`tracking-tighter`). Use uppercase labels with `tracking-[0.2em]`. Break the monotone by using `font-light` and `font-bold` contrast."
+  },
+  "colors": {
+    "background_base": "#060A11",
+    "surface": "#0C121E",
+    "border": "#1A2438",
+    "primary_cyan": "#00E5FF",
+    "primary_hover": "#00C9E0",
+    "text_main": "#FFFFFF",
+    "text_muted": "#8B9BB4",
+    "forbidden_colors": ["#1B93A4", "#7351B7"],
+    "rules": "Strictly dark theme. Deep blue/navy background with cyan accents. No gradient overloads. Use 1px borders (`border-[#1A2438]`) on surfaces instead of heavy shadows."
+  },
+  "layouts": {
+    "spacing": "Generous spacing. Sections should use `py-24` or `py-32`. Elements inside grids should have `gap-6` or `gap-8`.",
+    "grids": "Implement Bento Grids (`grid-cols-1 md:grid-cols-3 lg:grid-cols-4`) with asymmetric row spans for the 'Demonstrações' or 'Why Us' sections. Do not make boring symmetrical grids.",
+    "alignment": "Mobile-first responsive. Left-align text by default. Only center-align if it creates a deliberate visual tension."
+  },
+  "visual_enhancers": {
+    "glassmorphism": "Use `backdrop-blur-xl bg-[#060A11]/60` for sticky navigation and floating elements. Add a `border-b border-[#1A2438]` to ground it.",
+    "motion": "Use `framer-motion` for 'reveal on scroll' effects (staggered fade-up, masked text reveals). Use `lenis` for smooth momentum scrolling.",
+    "photography": "Spotlight treatment. Wrap images in containers with `overflow-hidden rounded-2xl` and a `bg-black/50` overlay that lightens on hover. Never use bare images.",
+    "buttons": "Sharp corners or completely pill-shaped (`rounded-full`). Primary: Solid cyan `bg-[#00E5FF] text-[#060A11] font-bold`. Secondary: Glassy or outlined."
+  },
+  "sections_instructions": {
+    "navbar": "Sticky, glassmorphism, `z-50`. Bilingual toggle (PT/EN state). Links. Mobile menu hamburger. 'Falar no WhatsApp' primary CTA.",
+    "hero": "Large Kinetic Hero. H1 'Transformamos ideias em soluções digitais.' split into lines, revealed sequentially via framer-motion mask. Subtle parallax background element or glowing cyan orb (`blur-[120px] opacity-20`).",
+    "value_strip": "Slow editorial marquee (`react-fast-marquee`) across the screen with keywords like 'UI/UX DESIGN • WEB APPS • MOBILE APPS • E-COMMERCE • '.",
+    "services": "4 services with 'Quero este serviço' WhatsApp CTAs. Use hover lift effects. Include Phosphor or Lucide icons.",
+    "demonstrations": "8 interactive demo cards (RENT-A-CAR, IMOBILIÁRIA, RESTAURANTE, ESCOLA, HOTEL, SALÃO/BARBEARIA, DELIVERY, EMPRESA/SERVIÇOS). Clicking a card opens a Shadcn Dialog containing a rich preview of the solution.",
+    "how_it_works": "4 steps timeline. Use a vertical connecting line on desktop, or numbered large background digits (`text-8xl opacity-5`).",
+    "why_us": "Numbered manifesto chapters. Large typography (e.g., '01. Foco no Negócio').",
+    "about": "A bold text manifesto. 'AngoAPPS é uma agência angolana...'",
+    "quotation_form": "Form containing Name, Service Dropdown, Message. On submit -> `window.open('https://wa.me/244959384015?text=' + encodedText)`.",
+    "faq": "Shadcn Accordion. Minimalist styling, 1px bottom border for items.",
+    "footer": "Massive 'LET'S TALK' or 'VAMOS CONVERSAR' text. Floating WhatsApp button (`bottom-6 right-6`)."
+  },
+  "image_urls": [
+    {
+      "category": "agency_office",
+      "url": "https://images.unsplash.com/photo-1481151500463-1fa2dd2d5dbe",
+      "description": "Dark premium agency office, use with heavy overlay."
+    },
+    {
+      "category": "demo_rent_a_car",
+      "url": "https://images.unsplash.com/photo-1704476944918-c1258561ebb9",
+      "description": "Luxury car rental"
+    },
+    {
+      "category": "demo_real_estate",
+      "url": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455",
+      "description": "Modern real estate"
+    },
+    {
+      "category": "demo_restaurant",
+      "url": "https://images.unsplash.com/photo-1776774795092-63a3b45ec1f8",
+      "description": "Fine dining restaurant"
+    },
+    {
+      "category": "demo_school",
+      "url": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6",
+      "description": "University campus"
+    },
+    {
+      "category": "demo_hotel",
+      "url": "https://images.unsplash.com/photo-1552858725-a19e7fcd3ac4",
+      "description": "Luxury hotel room"
+    },
+    {
+      "category": "demo_barbershop",
+      "url": "https://images.unsplash.com/photo-1726835498689-b4f6dbcdbdfb",
+      "description": "Premium barbershop"
+    },
+    {
+      "category": "demo_delivery",
+      "url": "https://images.unsplash.com/photo-1617347454431-f49d7ff5c3b1",
+      "description": "Food delivery scooter night"
+    },
+    {
+      "category": "demo_corporate",
+      "url": "https://images.unsplash.com/photo-1758520145147-c30bc656f314",
+      "description": "Professional business team office dark"
+    },
+    {
+      "category": "mockup_device",
+      "url": "https://images.unsplash.com/photo-1581287053822-fd7bf4f4bfec",
+      "description": "Smartphone mockup for UI previews in Dialog"
+    }
+  ],
+  "accessibility": {
+    "contrast": "Ensure #00E5FF text has sufficient contrast, or use it on larger typography. Do not use pure transparent backgrounds for text-bearing surfaces.",
+    "testing": "All interactive elements, buttons, nav links, and form inputs MUST have `data-testid`."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic outputs. Break the 'AI slop' aesthetic by using asymmetric bento grids and dramatic typography sizes.",
+    "DO NOT apply `transition: all`. Target specific properties.",
+    "Install and setup `@studio-freight/react-lenis` (or `lenis` / `react-lenis`) for smooth scrolling. Wrap your main layout in `<ReactLenis root>`.",
+    "DO NOT use HTML `<select>`, use Shadcn `Select`.",
+    "DO NOT use generic colors. Stick to the `#060A11` base and `#00E5FF` accent.",
+    "All form submittals must format a WhatsApp message string and open the WhatsApp link (`wa.me/244959384015`).",
+    "Embed the font imports in `index.css`.",
+    "Create a bilingual structure (PT/EN). Use a simple state or context to toggle text.",
+    "For the Demonstrações cards, clicking them opens a Shadcn Dialog showing a simulated 'preview' of what AngoAPPS can build for that niche (e.g., a mockup image plus feature list)."
+  ]
+}
